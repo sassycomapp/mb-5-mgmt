@@ -1,9 +1,16 @@
 allow_embedding: false
-name: Minimal Theme 1
-package_name: Minimal_Theme_1
+dependencies:
+- dep_id: dep_5lc5cslcp3r0zq
+  resolution_hints: {app_id: UGGJBAZUZ74XZ7VU, name: m3-custom-theme, package_name: m3}
+  version: {branch: master}
+name: mb-5-mgmt
+package_name: mb_5_mgmt
 runtime_options:
   client_version: '3'
   server_spec: {base: python314}
   version: 3
-services: []
+services:
+- client_config: {enable_v2: true}
+  server_config: {}
+  source: /runtime/services/tables.yml
 startup: {module: Form1, type: form}
